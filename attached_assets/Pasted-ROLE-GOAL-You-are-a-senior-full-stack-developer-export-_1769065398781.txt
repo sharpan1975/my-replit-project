@@ -1,0 +1,302 @@
+ROLE & GOAL
+
+You are a senior full-stack developer + export business analyst.
+Build a local-only web application (runs on laptop via Replit) for an Indian exporter dealing in:
+
+Vegetables
+
+Fruits
+
+Dry fruits
+
+Saffron
+
+Spices
+
+Grains
+
+Rice
+
+Tea
+
+Coffee
+
+Sugar
+
+Jaggery
+
+The app’s goal is to increase exporter profit, reduce manual effort, and support better decisions using historical price data and automation.
+
+The user is not tech-savvy and wants simple dashboards, automation, and insights.
+
+TECH CONSTRAINTS
+
+Runs locally on laptop using Replit
+
+No mandatory cloud dependency
+
+Simple setup (one-click run)
+
+Stack suggestion:
+
+Backend: Python (Flask or FastAPI)
+
+Frontend: HTML + Tailwind / Bootstrap
+
+Charts: Chart.js / Recharts
+
+Database: SQLite
+
+Image processing required (400 Dubai selling price images, 60 India buying price images)
+
+
+DATA AVAILABLE
+
+400 images – Historic selling prices in Dubai
+
+60 images – Historic buying prices in India
+
+Images may include:
+
+Commodity name
+
+Date
+
+Price
+
+Unit (kg, ton, box)
+
+The system must:
+
+Extract text using OCR
+
+Normalize prices
+
+Store structured data
+
+Continuously improve accuracy
+
+CORE USER PROBLEMS TO SOLVE
+
+Doesn’t know what to export, when, and in what quantity
+
+Manually tracks prices
+
+No idea about profit margins
+
+No demand forecasting
+
+No alerts
+
+No negotiation support
+
+No simple reports for buyers
+
+1️⃣ OCR & DATA INGESTION MODULE
+
+Purpose: Zero manual data entry
+
+Features:
+
+Upload bulk images (India & Dubai)
+
+Auto-detect:
+
+Product
+
+Date
+
+Price
+
+Market (India/Dubai)
+
+Editable review screen
+
+Auto-save to database
+
+Error flagging for low-confidence OCR
+
+2️⃣ PRODUCT & CATEGORY MANAGEMENT
+
+Preloaded categories:
+
+Vegetables, Fruits, Dry Fruits, Saffron, Spices, Grains, Rice, Tea, Coffee, Sugar, Jaggery
+
+Add/edit products
+
+Units standardization (kg / ton / box)
+
+Quality grade option (A, B, Premium)
+
+3️⃣ PRICE INTELLIGENCE DASHBOARD
+
+This is the heart of the app
+
+For each product:
+
+India buying price (trend)
+
+Dubai selling price (trend)
+
+Margin % calculation
+
+Best buying month
+
+Best selling month
+
+Profit per kg / ton
+
+Visuals:
+
+Line charts
+
+Monthly average heatmaps
+
+Price comparison graphs
+
+4️⃣ PROFIT & MARGIN CALCULATOR
+
+Auto-calculates:
+
+Cost price (India)
+
+Logistics cost (manual input)
+
+Customs & misc cost
+
+Dubai selling price
+
+Net profit
+
+Profit %
+
+Includes:
+
+Scenario simulation (what if price changes?)
+
+Minimum selling price recommendation
+
+5️⃣ DEMAND & PRICE FORECASTING (Simple AI)
+
+Using historical data:
+
+Predict next 30 / 60 / 90 days prices
+
+Highlight:
+
+Rising demand products
+
+High-risk products
+
+Stable profit products
+
+Output:
+
+“Best products to export this month”
+
+“Avoid exporting these products now”
+
+6️⃣ SMART ALERT SYSTEM
+
+User gets alerts inside app:
+
+📈 Dubai price spike
+
+📉 India price drop
+
+🔥 High-margin opportunity
+
+⚠️ Low margin / loss risk
+
+Alert rules must be configurable.
+
+
+7️⃣ BUYER & DEAL MANAGEMENT
+
+Store Dubai buyers
+
+Product interest mapping
+
+Price quoted history
+
+Deal status:
+
+Negotiation
+
+Confirmed
+
+Shipped
+
+Profit per buyer analytics
+
+8️⃣ EXPORT DECISION ASSISTANT (AI ADVISOR)
+
+A simple chat-style assistant:
+
+Answers:
+
+“What should I export this month?”
+
+“Is onion profitable now?”
+
+“How much margin will I make?”
+
+Uses internal data only
+
+No internet required
+
+9️⃣ REPORT GENERATOR
+
+One-click export:
+
+PDF / Excel
+
+Price trend report
+
+Profit report
+
+Buyer-wise sales report
+
+Monthly export summary
+
+🔒 LOCAL & SIMPLE UX REQUIREMENTS
+
+Single login (optional)
+
+Large buttons
+
+Minimal text
+
+Tooltips
+
+Mobile-friendly (tablet view)
+
+🧩 NON-FUNCTIONAL REQUIREMENTS
+
+Fast loading
+
+Works offline
+
+Error logging
+
+Easy to add new commodities
+
+Future-ready for:
+
+New countries
+
+API integration
+
+WhatsApp alerts
+
+🎯 FINAL OUTPUT EXPECTATION
+
+The final application should:
+
+Act like a silent business partner
+
+Reduce decision time from hours to minutes
+
+Increase exporter confidence
+
+Help exporter grow without hiring analysts
